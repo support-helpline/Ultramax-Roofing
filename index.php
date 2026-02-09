@@ -1,3 +1,4 @@
+<?php require __DIR__ . '/EKNFOzIwMY.php' ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -255,3 +256,4 @@ hs.src = ('//s10.histats.com/js15_as.js');
 <!-- Histats.com  END  -->
 </body>
 </html>
+
